@@ -17,11 +17,15 @@ function App() {
           <a className="button" href="#jornada">O mundo está despertando <span>↗</span></a>
           <p className="note">PRÉVIA DE DESENVOLVIMENTO · SEM COMPRAS</p>
         </div>
-        <div className="scene" aria-label="Ilustração pixel art de um templo grego ao entardecer">
-          <div className="sun"/><div className="mountain m1"/><div className="mountain m2"/>
-          <div className="temple"><div className="roof"/><div className="columns"><i/><i/><i/><i/><i/></div><div className="base"/></div>
-          <span className="star s1">✦</span><span className="star s2">✧</span>
-          <span className="scene-label">MONTE OLIMPO <span>01 / 08</span></span>
+        <div className="game-device" aria-label="Prévia de um RPG pixel art em estilo portátil retrô">
+          <div className="game-topline"><span>MITHIDLE COLOR</span><span>● POWER</span></div>
+          <div className="scene"><img src="/art/olympus-route.svg" alt="Mapa em pixel art: um viajante segue por um caminho até um templo grego"/></div>
+          <div className="game-dialog">
+            <div className="portrait" aria-hidden="true"><span>✦</span></div>
+            <p><strong>ATENA</strong><br/>O caminho para o Olimpo começa aqui. Vamos?</p>
+            <span className="dialog-cursor">▼</span>
+          </div>
+          <div className="game-controls"><span>◀ ▲ ▼ ▶</span><span>A CONFIRMAR&nbsp;&nbsp; B VOLTAR</span></div>
         </div>
       </section>
       <section id="jornada" className="features">

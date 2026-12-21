@@ -17,7 +17,7 @@ docker compose up --build
 - Página: http://localhost:5173
 - API: http://localhost:8000/health
 - OpenAPI: http://localhost:8000/docs
-- PostgreSQL local: `localhost:5432` (database `mithidle`, user `mithidle_local`; credencial exclusiva de desenvolvimento declarada no Compose).
+- PostgreSQL roda apenas na rede interna do Compose para evitar conflito com serviços locais na porta 5432. Acesse com `docker compose exec db psql -U mithidle_local -d mithidle`.
 
 Para encerrar: `docker compose down`. Os dados locais ficam no volume `mithidle-postgres`; para removê-los intencionalmente use `docker compose down -v`.
 

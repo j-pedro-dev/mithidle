@@ -1,7 +1,7 @@
-# Vulcano.
+# Vulcano
 
 - **ID:** `vulcano`
-- **Nome:** Vulcano.
+- **Nome:** Vulcano
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Romana (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

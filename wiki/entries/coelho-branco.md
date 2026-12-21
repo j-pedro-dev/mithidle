@@ -1,7 +1,7 @@
-# Coelho Branco.
+# Coelho Branco
 
 - **ID:** `coelho-branco`
-- **Nome:** Coelho Branco.
+- **Nome:** Coelho Branco
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Literatura clássica (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

@@ -1,7 +1,7 @@
-# Nanã.
+# Nanã
 
 - **ID:** `nana`
-- **Nome:** Nanã.
+- **Nome:** Nanã
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Iorubá e afro-diaspórica (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

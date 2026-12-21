@@ -1,7 +1,7 @@
-# Supay.
+# Supay
 
 - **ID:** `supay`
-- **Nome:** Supay.
+- **Nome:** Supay
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Andina (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

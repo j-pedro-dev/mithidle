@@ -1,7 +1,7 @@
-# Lobisomem.
+# Lobisomem
 
 - **ID:** `lobisomem`
-- **Nome:** Lobisomem.
+- **Nome:** Lobisomem
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Folclore brasileiro (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

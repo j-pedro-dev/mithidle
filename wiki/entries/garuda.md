@@ -1,7 +1,7 @@
-# Garuda.
+# Garuda
 
 - **ID:** `garuda`
-- **Nome:** Garuda.
+- **Nome:** Garuda
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Hindu (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

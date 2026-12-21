@@ -1,7 +1,7 @@
-# banshee.
+# banshee
 
 - **ID:** `banshee`
-- **Nome:** banshee.
+- **Nome:** banshee
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Celta e irlandesa (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

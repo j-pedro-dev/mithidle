@@ -1,7 +1,7 @@
-# Dama do Lago.
+# Dama do Lago
 
 - **ID:** `dama-do-lago`
-- **Nome:** Dama do Lago.
+- **Nome:** Dama do Lago
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Arturiana (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

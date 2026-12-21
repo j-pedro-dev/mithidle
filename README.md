@@ -64,11 +64,32 @@ pytest -q
 
 ## Estrutura
 
-- `frontend/`: React, TypeScript e Vite; tema pixelado responsivo e ilustração provisória em CSS.
+- `frontend/`: React, TypeScript e Vite; interface responsiva inspirada em RPGs portáteis 2D da era GBA, com mapa em tiles de pixel art original.
 - `backend/`: FastAPI e teste automatizado de `/health`; dependências para SQLAlchemy, Alembic e PostgreSQL.
 - `wiki/`: páginas com IDs estáveis derivadas do catálogo candidato. Todas começam como rascunho sem fontes verificadas.
 - `docs/reference/`: documento de referência recebido para o projeto.
 - `SPEC.md`: escopo e requisitos do jogo.
+
+## Agentes do Claude Code
+
+Subagentes do projeto ficam em `.claude/agents/` e são carregados pelo Claude Code ao abrir esta pasta. O Claude delega a eles pela descrição; também é possível pedir pelo nome ("use o gba-art-director para revisar esta tela").
+
+| Agente | Papel | Edita? |
+| --- | --- | --- |
+| `gba-art-director` | Estilo pixel art inspirado em RPGs portáteis da era GBA: tiles, paletas de 15 bits, sprites, escala inteira; impede cópia de Pokémon ou outros jogos | Sim |
+| `pixel-ui-engineer` | Frontend React/TypeScript: mapa em tiles, diálogos, menus, i18n, mobile | Sim |
+| `idle-systems-designer` | Economia, missões, progressão offline e tutorial, com simulações em `docs/design/` | Sim |
+| `fastapi-backend-engineer` | API, banco, migrações, servidor autoritativo, claims idempotentes, testes | Sim |
+| `game-security-reviewer` | Revisão de trapaça, duplicação de recursos, IDOR e autenticação | Não |
+| `mythology-wiki-editor` | Pesquisa com fontes verificáveis e revisão cultural da wiki | Sim (só `wiki/`) |
+| `qa-playtester` | Build, testes, fluxo no navegador desktop/mobile e critérios de aceite | Não |
+
+Os agentes com memória de projeto (`gba-art-director`, `idle-systems-designer` e `mythology-wiki-editor`) guardam decisões em `.claude/agent-memory/`, que pode ser versionado.
+
+## Verificações registradas
+
+- 2026-12-21: `docker compose config -q` sem erros após corrigir o volume do PostgreSQL (`mithidle-postgres`) e isolar `node_modules` do container web com volume anônimo. A subida completa (`docker compose up --build`) não foi executada nesta verificação.
+- 2026-12-21: wiki regenerada com 266 entradas, todas em rascunho: adicionadas as entradas da lista Cristã, removidos pontos finais dos nomes e índice agrupado por tradição na ordem do `SPEC.md`. A seção Aborígene australiana segue sem entradas, por definição do SPEC.
 
 ## Pendências
 

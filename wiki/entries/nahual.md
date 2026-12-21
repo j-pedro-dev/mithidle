@@ -1,7 +1,7 @@
-# Nahual.
+# Nahual
 
 - **ID:** `nahual`
-- **Nome:** Nahual.
+- **Nome:** Nahual
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Criptídeos e lendas urbanas (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

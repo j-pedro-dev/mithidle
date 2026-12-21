@@ -1,7 +1,7 @@
-# Lisa.
+# Lisa
 
 - **ID:** `lisa`
-- **Nome:** Lisa.
+- **Nome:** Lisa
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Africana ocidental (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

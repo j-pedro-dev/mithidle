@@ -1,7 +1,7 @@
-# rusalka.
+# rusalka
 
 - **ID:** `rusalka`
-- **Nome:** rusalka.
+- **Nome:** rusalka
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Eslava (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

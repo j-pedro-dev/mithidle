@@ -1,7 +1,7 @@
-# Ijiraq.
+# Ijiraq
 
 - **ID:** `ijiraq`
-- **Nome:** Ijiraq.
+- **Nome:** Ijiraq
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Inuíte (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

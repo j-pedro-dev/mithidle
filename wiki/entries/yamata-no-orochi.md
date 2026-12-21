@@ -1,7 +1,7 @@
-# Yamata no Orochi.
+# Yamata no Orochi
 
 - **ID:** `yamata-no-orochi`
-- **Nome:** Yamata no Orochi.
+- **Nome:** Yamata no Orochi
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Japonesa (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

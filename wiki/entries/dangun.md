@@ -1,7 +1,7 @@
-# Dangun.
+# Dangun
 
 - **ID:** `dangun`
-- **Nome:** Dangun.
+- **Nome:** Dangun
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Coreana (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

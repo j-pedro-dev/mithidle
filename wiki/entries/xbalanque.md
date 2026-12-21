@@ -1,7 +1,7 @@
-# Xbalanqué.
+# Xbalanqué
 
 - **ID:** `xbalanque`
-- **Nome:** Xbalanqué.
+- **Nome:** Xbalanqué
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Mesoamericana (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

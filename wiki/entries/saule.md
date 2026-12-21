@@ -1,7 +1,7 @@
-# Saule.
+# Saule
 
 - **ID:** `saule`
-- **Nome:** Saule.
+- **Nome:** Saule
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Báltica (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

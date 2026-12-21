@@ -1,7 +1,7 @@
-# Barong.
+# Barong
 
 - **ID:** `barong`
-- **Nome:** Barong.
+- **Nome:** Barong
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Sudeste Asiático (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

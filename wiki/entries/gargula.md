@@ -1,7 +1,7 @@
-# gárgula.
+# gárgula
 
 - **ID:** `gargula`
-- **Nome:** gárgula.
+- **Nome:** gárgula
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Bestiário medieval (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

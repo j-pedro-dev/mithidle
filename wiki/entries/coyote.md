@@ -1,7 +1,7 @@
-# Coyote.
+# Coyote
 
 - **ID:** `coyote`
-- **Nome:** Coyote.
+- **Nome:** Coyote
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Indígenas norte-americanas (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

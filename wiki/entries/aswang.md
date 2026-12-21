@@ -1,7 +1,7 @@
-# Aswang.
+# Aswang
 
 - **ID:** `aswang`
-- **Nome:** Aswang.
+- **Nome:** Aswang
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Filipina (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

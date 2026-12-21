@@ -1,7 +1,7 @@
-# Pazuzu.
+# Pazuzu
 
 - **ID:** `pazuzu`
-- **Nome:** Pazuzu.
+- **Nome:** Pazuzu
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Mesopotâmica (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

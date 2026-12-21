@@ -1,7 +1,7 @@
-# Louhi.
+# Louhi
 
 - **ID:** `louhi`
-- **Nome:** Louhi.
+- **Nome:** Louhi
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Fino-úgrica (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

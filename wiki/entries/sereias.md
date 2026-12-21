@@ -1,7 +1,7 @@
-# Sereias.
+# Sereias
 
 - **ID:** `sereias`
-- **Nome:** Sereias.
+- **Nome:** Sereias
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Grega (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

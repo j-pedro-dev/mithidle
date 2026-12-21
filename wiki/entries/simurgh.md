@@ -1,7 +1,7 @@
-# Simurgh.
+# Simurgh
 
 - **ID:** `simurgh`
-- **Nome:** Simurgh.
+- **Nome:** Simurgh
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Persa e zoroastriana (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

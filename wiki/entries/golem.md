@@ -1,7 +1,7 @@
-# golem.
+# golem
 
 - **ID:** `golem`
-- **Nome:** golem.
+- **Nome:** golem
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Judaica e bíblica (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

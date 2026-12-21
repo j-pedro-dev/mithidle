@@ -1,7 +1,7 @@
-# jiangshi.
+# jiangshi
 
 - **ID:** `jiangshi`
-- **Nome:** jiangshi.
+- **Nome:** jiangshi
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Chinesa (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

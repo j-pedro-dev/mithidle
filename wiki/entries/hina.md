@@ -1,7 +1,7 @@
-# Hina.
+# Hina
 
 - **ID:** `hina`
-- **Nome:** Hina.
+- **Nome:** Hina
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Polinésia e Māori (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

@@ -1,7 +1,7 @@
-# Nidhogg.
+# Nidhogg
 
 - **ID:** `nidhogg`
-- **Nome:** Nidhogg.
+- **Nome:** Nidhogg
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Nórdica (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

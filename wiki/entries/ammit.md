@@ -1,7 +1,7 @@
-# Ammit.
+# Ammit
 
 - **ID:** `ammit`
-- **Nome:** Ammit.
+- **Nome:** Ammit
 - **Variantes:** Não documentadas.
 - **Tradição específica:** Egípcia (rótulo provisório do catálogo).
 - **Tipo:** Não classificado.

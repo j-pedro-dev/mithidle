@@ -15,7 +15,7 @@
     build: ./backend
     environment:
       DATABASE_URL: postgresql+psycopg://mithidle_local:local_dev_only@db:5432/mithidle
-    ports: ["8000:8000"]
+    ports: ["8001:8000"]
     depends_on:
       db: { condition: service_healthy }
     healthcheck:
